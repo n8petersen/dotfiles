@@ -240,7 +240,7 @@
       "Bash(argocd admin *)"
     ]
   },
-  "model": "opusplan",
+  "model": "sonnet",
   "attribution": {
     "commit": ""
   },
@@ -251,9 +251,9 @@
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
   },
+  "tui": "fullscreen",
   "theme": "dark",
   "preferredNotifChannel": "auto",
   "remoteControlAtStartup": true,
-  "agentPushNotifEnabled": false,
-  "tui": "fullscreen"
+  "agentPushNotifEnabled": false
 }

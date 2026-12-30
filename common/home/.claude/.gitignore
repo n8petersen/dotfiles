@@ -23,3 +23,12 @@ daemon.status.json
 daemon/
 jobs/
 tasks/
+
+# Synced/runtime data, account IDs, caches
+skills/
+state/
+telemetry/
+plugins/store/
+plugins/synced/
+plugins/plugin-directory-cache-v2.json
+gh-pr-status-cache.json

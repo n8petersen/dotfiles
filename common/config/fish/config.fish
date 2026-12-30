@@ -37,7 +37,6 @@ alias gst='git status'
 alias tf='terraform'
 alias kb='kubectl'
 alias kbc='kubectl config'
-alias kssh='kitty +kitten ssh'
 alias kctx="kubectx"
 alias ctx="kubectx"
 alias q='exit'
@@ -45,5 +44,6 @@ alias :q='exit'
 alias c="claude"
 alias pbcopy='xsel --input --clipboard'
 alias pbpaste='xsel --output --clipboard'
+alias oc="opencode"
 
 fish_add_path $HOME/.local/bin

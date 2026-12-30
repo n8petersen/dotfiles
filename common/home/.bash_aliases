@@ -14,7 +14,7 @@ case "$(uname -s)" in
         # client handles them fine. kitty isn't available on Windows.
         alias ssh='/c/Windows/System32/OpenSSH/ssh.exe'
         ;;
-    *)
+    Linux)
         alias ssh='kitty +kitten ssh'
         ;;
 esac
